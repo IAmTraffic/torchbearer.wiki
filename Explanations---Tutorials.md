@@ -6,6 +6,6 @@ If the item already exists (either in the item tab or in a compendium), just dra
 
 ## How do I add items to my character?
 
-Torchbearer Items are, ironically, not treated as items by this system. In the current version of the system, your character inventory is represented by an array of textboxes, not unlike those of the official Torchbearer character sheet. You can simply fill these in with your written descriptions of items in the exact same way that you would in on a pen-and-paper character sheet.
+Torchbearer Items are, ironically, not treated as items by this system. In the current version of the system, your character inventory is represented by an array of textboxes, not unlike those of the official Torchbearer character sheet. You can simply fill these in with your written descriptions of items in the exact same way that you would on a pen-and-paper character sheet.
 
 The functionality of treating items as, well, items (in the same way that skills, spells, etc. are treated as items) is a feature currently being considered for future development. It is more technically complex than it may seem on the surface, and I personally believe that the versatility of a simple text field is potentially more valuable than a rigidly defined technical system. Since the effort required is relatively high, and the utility is relatively low, it is not currently a part of the system. If you want this to be implemented, or if you want the system to remain unchanged, please let me know so that I can properly consider the userbase's wants.
